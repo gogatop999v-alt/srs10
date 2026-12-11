@@ -1,0 +1,26 @@
+name: taskflow
+description: TaskFlow — управление проектами и задачами (Flutter + Drift/SQLite).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  drift: ^2.20.0
+  drift_flutter: ^0.2.0
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  flutter_riverpod: ^2.5.1   # state management (этап 4)
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.20.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
